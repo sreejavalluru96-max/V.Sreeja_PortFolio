@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Project</title>
+    <style>
+         body{
+            background-color: rgba(90, 87, 87, 0.619);
+        }
+
+        .nav {
+           display:flex;
+           background-color: #dcdcdc;
+           gap: 10px;
+        }
+
+        .nav a {
+           padding: 12px 25px;/*top-bottom left-right*/
+           text-decoration: none;
+           color: black;
+           font-size: 18px;
+        }
+
+        .nav a:hover {
+           background-color: gray;
+           color: white;
+        }
+        
+        .head{
+           background-color:rgba(83, 82, 82, 0.767);
+           height:70px;
+           font-weight:bold;
+           font-size:40px;
+           margin-top:10px;
+           display:flex; /* makes flexbox */
+           justify-content:center;
+           align-items: center;
+           font-family:arial;
+        }
+        
+        *{
+         box-sizing: border-box;
+        }
+        
+        .content{
+            margin:20px 0px 20px 30px;
+
+        }
+
+        .box2{
+            background-color:#dcdcdc;
+            height:500px;          /* fits content better */
+            width:60%;
+            border-radius:15px;
+            padding:10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size:30px;
+        }
+
+        .footer{
+            background-color:white;
+            color:black;
+            height:60px;
+            font-size:25px;
+            display:flex; 
+            justify-content: center;
+            align-items: center;
+
+        }
+        
+    </style>
+</head>
+<body>
+       <nav class="nav">
+        <div class="nav a">
+        <a href="index.html">Home</a>
+        <a href="skills.html">skills</a>
+        <a href="projects.html">projects</a>
+        <a href="contact.html">contact</a>
+        </div>
+        </nav>
+
+        <header class="head">My Projects</header>
+         
+        <div class="content">
+        <div class="box2">
+         <ul>
+            <li><a href="Forms1.html">FORM Demo Page</li><br>
+            <li><a href="external.html">Simple Restaurant Webpage</li><br>
+            <li><a href="HTML Demo Page.html">HTML Demo Page</a></li><br>
+         </ul>
+         </div>
+        </div>
+
+         <footer class="footer">
+        <p>&copy 2026 My Portfolio</p>
+        </footer>
+
+</body>
+</html>

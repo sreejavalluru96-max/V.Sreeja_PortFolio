@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MY PORT-FOLIO</title>
+    <style>
+        body{
+            background-color: rgba(90, 87, 87, 0.619);
+        }
+
+        .head{
+           background-color:rgba(83, 82, 82, 0.767);
+           height:70px;
+           font-weight:bold;
+           font-size:40px;
+           margin-top:10px;
+           display:flex; /* makes flexbox */
+           justify-content:center;
+           align-items: center;
+           font-family:arial;
+        }
+
+        .nav {
+           display:flex;
+           background-color: #dcdcdc;
+           gap: 10px;
+        }
+
+        .nav a {
+           padding: 12px 25px;/*top-bottom left-right*/
+           text-decoration: none;
+           color: black;
+           font-size: 18px;
+        }
+
+        .nav a:hover {
+           background-color: gray;
+           color: white;
+        }
+        .box{
+            box-shadow:5px 5px 6px rgb(0, 0, 0);
+            margin-top:40px;
+            margin-left:30px;
+            height:450px;
+            width:60%;
+            background-color:rgba(108, 108, 108, 0.85);
+            color:rgb(16, 15, 15);
+            border-radius:15px;
+
+        }
+        .box:hover{
+            color:aliceblue
+        }
+        .content{
+            font-size:20px;
+            padding:20px;
+
+        }
+        .content h2{
+            font-size:32px;
+            margin-bottom:20px;
+        }
+        .main{
+            display: flex;
+            align-items: center;
+            gap: 120px;
+            margin:10px;
+        }
+        .profile img{
+            height: 300px;
+            width: 300px;
+            border-radius:50%;
+            border: 3px solid black;
+            
+        }
+        .footer{
+            background-color:white;
+            color:black;
+            text-align: center;
+            height:60px;
+            font-size:25px;
+            display:flex; 
+            justify-content: center;
+            align-items: center;
+            margin-top:50px;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <header class="head">Welcome To My Portfolio</header>
+    <nav class="nav">
+        <div class="nav a">
+        <a href="index.html">Home</a>
+        <a href="skills.html">skills</a>
+        <a href="projects.html">projects</a>
+        <a href="contact.html">contact</a>
+        </div>
+    </nav>
+
+    <div class="main">
+       <div class="box">
+        <div class="content">
+    <h2>About Me</h2>
+    <p>
+      <h3>Hello!<br>.........<br></h3> I am a passionate web development student with a strong interest in technology and programming. 
+      I have basic knowledge of HTML and CSS for building websites, and I also know Java and C programming.
+    </p>
+
+     <p>
+      I am continuously working to improve my coding skills and deepen my understanding of software development. 
+      In the future, I plan to learn C++ and explore Artificial Intelligence and Machine Learning (AI & ML) 
+      to expand my knowledge in advanced technologies.
+    </p>
+
+     <p>
+      My goal is to become a skilled developer who can build innovative, efficient, and impactful solutions.
+     </p>
+       </div>
+    </div>
+
+       <div class="profile">
+        <img src="Screenshot 2025-08-09 153149.png" alt="My Photo">
+    </div>
+    </div>
+    <footer class="footer">
+        <p>&copy 2026 My Portfolio</p>
+    </footer>
+</body>
+</html>

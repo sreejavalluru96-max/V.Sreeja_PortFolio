@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .head{
+            background-color: #2f455c;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .box{
+          background-color:aliceblue;
+          color: black;
+          box-shadow:0px 0px 5px black;
+          font-weight:bold;
+          font-size:20px;
+          border-radius:5px;
+          width: 380px;
+          padding: 25px;
+          margin:auto;
+          height:68vh;
+          margin-top: 20px;
+          margin-bottom: 20px;
+        }
+        .content{
+            width:380px;
+            border-radius:5px;
+        }
+        .color{
+            border-radius: 10px;
+            margin:auto;
+        }
+        button{
+            width:100%;
+            padding:10px;
+            background-color:#007bff;
+            color:white;
+            border:none;
+        }
+        a{
+               color:white;
+        }
+        button:hover{
+            background-color:#0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div  class="head">
+    <header>College Feedback System</header>
+    </div>
+
+    <div class="box" >
+        <h2 align="center">Feedback Form</h2>
+        <div>
+           <form>
+             <label for="Name"> Name:</label><br>
+             <input class="content" placeholder="Enter your name" id="Name" name="Name"/><br>
+             <br>
+             <label for="Email"> Email:</label><br>
+             <input class="content" placeholder="abc@gmail.com" id="Email" name="Email"/><br>
+             <br>
+             <label for="Department"> Department:</label><br>
+             <input class="content" placeholder="Select" id="Department" name="Department"/><br>
+             <br>
+             <label for="Rating"> Rating:</label><br>
+             <input class="content" placeholder="Select" id="Rating" name="Rating"/><br>
+             <br>
+             Comments:<br>
+             <textarea rows="4" cols="30">Write your Feedback</textarea>
+             <br>
+             <input class="color" type="submit" value="submit" style="background-color: blue;">
+             <input class="color" type="reset" value="reset" style="background-color: gray;">
+           </form>
+        </div>
+    </div>
+    <footer class="head">&copy; 2026 KLH University Hyderabad|Feedback Portal</footer>
+    <br>
+    <button><a href="More3.html">More</a></button>
+</body>
+</html>
